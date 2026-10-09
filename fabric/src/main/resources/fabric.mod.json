@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "endrem_additions",
+  "version": "${version}",
+  "name": "End Remastered Expanded",
+  "description": "Expands on End Remastered by adding new unique eyes.",
+  "authors": [
+    "Yori3o"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/end-remastered-additions"
+  },
+  "license": "MIT",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+  },
+  "mixins": [
+    "endrem_additions.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": ">=1.21",
+    "endrem": "*"
+  },
+    "custom": {
+        "modmenu": {
+            "links": {
+                "modmenu.curseforge":"https://www.curseforge.com/minecraft/mc-mods/end-remastered-additions",
+                "modmenu.modrinth":"https://modrinth.com/mod/end-remastered-additions"
+            }
+        }
+    }
+}
