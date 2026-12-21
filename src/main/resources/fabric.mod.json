@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "endrem_additions",
+  "version": "${version}",
+  "name": "End Remastered Additions",
+  "authors": [
+    "Yori3o"
+  ],
+  "license": "MIT",
+  "icon": "logo.png",
+  "mixins": [
+    "endrem_additions.mixins.json"
+  ],
+  "depends": {
+    "fabric-api": "*",
+    "endrem": "*",
+    "minecraft": "${minecraft}"
+  }
+}

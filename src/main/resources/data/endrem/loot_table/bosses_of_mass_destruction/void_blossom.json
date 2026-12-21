@@ -1,0 +1,28 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "bosses_of_mass_destruction"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bosses_of_mass_destruction"
+    }
+  ],
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "item",
+          "name": "endrem:blossom_eye"
+        }
+      ],
+      "rolls": 1.0,
+      "name": "eye_pool"
+    }
+  ]
+}

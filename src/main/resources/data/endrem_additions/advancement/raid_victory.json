@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "victory": {
+      "trigger": "minecraft:hero_of_the_village"
+    }
+  },
+  "rewards": {
+    "function": "endrem_additions:raid_victory"
+  }
+}

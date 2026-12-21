@@ -1,0 +1,14 @@
+{
+  "refmap": "endrem_additions.refmap.json",
+  "required": true,
+  "package": "com.yori3o.endrem_additions.mixin",
+  "compatibilityLevel": "${java}",
+  "minVersion": "0.8",
+  "client": [],
+  "mixins": [
+    "JsonEyeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
