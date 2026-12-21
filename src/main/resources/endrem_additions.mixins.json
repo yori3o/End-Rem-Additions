@@ -4,7 +4,9 @@
   "package": "com.yori3o.endrem_additions.mixin",
   "compatibilityLevel": "${java}",
   "minVersion": "0.8",
-  "client": [],
+  "client": [
+    "TelemetryLifecycleMixin",
+    "TelemetryOptionsMixin"],
   "mixins": [
     "JsonEyeMixin"
   ],
