@@ -40,6 +40,8 @@ repositories {
 }
 
 dependencies {
+    compileOnly("maven.modrinth:yacl:${property("deps.yacl")}")
+
     compileOnly("maven.modrinth:endrem:${property("deps.endrem")}")
 
 }

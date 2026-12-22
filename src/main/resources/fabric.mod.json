@@ -8,6 +8,9 @@
   ],
   "license": "MIT",
   "icon": "logo.png",
+  "entrypoints": {
+    "modmenu": ["com.yori3o.endrem_additions.telemetry.ModMenuIntegration"]
+  },
   "mixins": [
     "endrem_additions.mixins.json"
   ],

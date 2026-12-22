@@ -45,6 +45,9 @@ repositories {
 }
 
 dependencies {
+    modCompileOnly("maven.modrinth:yacl:${property("deps.yacl")}")
+    modCompileOnly("maven.modrinth:modmenu:${property("deps.modmenu")}")
+
     modCompileOnly("maven.modrinth:endrem:${property("deps.endrem")}")
     /**
      * Fetches only the required Fabric API modules to not waste time downloading all of them for each version.
